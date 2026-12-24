@@ -1,20 +1,3 @@
-`# TODO: come up with a clever README`
-<!--
-### Recently Playlist
+Backend engineer. I build APIs and backend systems, and tools for working with AI coding agents, like [workstream](https://github.com/astrojose/workstream) and [wc-view](https://github.com/astrojose/wc-view).
 
-![Recent spotify plays](https://spotify-recently-played-readme.vercel.app/api?user=31jpbpbyugsja7kplfjofgp6ojpi&unique={true|1|on|yes})
-
-**astrojose/astrojose** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-- More about me, checkout my personal website [astrojose.xyz](https://astrojose.xyz)
-
-- 🌱 I’m currently learning Bitcoin Blockhain Development
-- 🔭 I’m currently working on [chaptype](https://chaptyp.web.app), a simple touch typing site based on Swahili words and texts.
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Thinking out loud about software, AI and work at [astrojose.xyz](https://astrojose.xyz).
